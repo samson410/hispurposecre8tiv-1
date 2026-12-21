@@ -8,7 +8,7 @@ import { SITE_CONFIG } from '@/data/site'
 export function ContactFormSection() {
   const [sent, setSent] = useState(false)
 
-  // TODO: Connect backend endpoint here
+  // TODO: Connect backend endpoint here.
   function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault()
     setSent(true)
