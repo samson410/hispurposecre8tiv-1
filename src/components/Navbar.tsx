@@ -19,7 +19,7 @@ export function Navbar() {
   return (
     <header className="site-header">
       <nav aria-label="Main navigation" className="nav-inner">
-        <Link href="/" className="wordmark" aria-label="Kora Frame home">
+        <Link href="/" className="wordmark" aria-label="HISPURPOSECRE8TIV home">
           <strong>{SITE_CONFIG.nameBold}</strong><span>{SITE_CONFIG.nameRegular}</span>
         </Link>
         <div className="desktop-nav">
@@ -33,10 +33,10 @@ export function Navbar() {
         </button>
       </nav>
       <div id="mobile-navigation" className={`mobile-drawer ${open ? 'is-open' : ''}`} aria-hidden={!open} inert={!open}>
-        <div className="drawer-top"><span className="eyebrow">EXPLORE KORA FRAME</span><button className="drawer-close" onClick={closeDrawer} aria-label="Close navigation"><X aria-hidden="true" /></button></div>
+        <div className="drawer-top"><span className="eyebrow">HISPURPOSECRE8TIV</span><button className="drawer-close" onClick={closeDrawer} aria-label="Close navigation"><X aria-hidden="true" /></button></div>
         <Link href="/" onClick={closeDrawer} className="drawer-link">Home <span>↗</span></Link>
         {SITE_CONFIG.navigation.map((item) => <Link key={item.href} href={item.href} onClick={closeDrawer} aria-current={pathname === item.href ? 'page' : undefined} className="drawer-link">{item.label}<span>↗</span></Link>)}
-        <p className="drawer-note">Lagos, Nigeria · {SITE_CONFIG.email}</p>
+        <p className="drawer-note">Speak with our team: {SITE_CONFIG.email}</p>
       </div>
       {open && <button className="drawer-scrim" aria-label="Close navigation overlay" onClick={closeDrawer} />}
     </header>
