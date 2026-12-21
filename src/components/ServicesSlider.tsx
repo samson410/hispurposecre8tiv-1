@@ -13,6 +13,7 @@ export function ServicesSlider() {
     setActive((current) => (current + direction + SITE_CONFIG.services.length) % SITE_CONFIG.services.length)
   }
 
+  // Shared services section uses the active SITE_CONFIG.services entry and bottom pagination.
   return (
     <section className="services-section" aria-labelledby="services-heading">
       <div className="services-content">

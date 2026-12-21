@@ -245,6 +245,118 @@ body::before { content: ''; position: fixed; inset: 0; z-index: -1; pointer-even
   .footer-legal { flex-wrap: wrap; }
 }
 
+/* Shared route shell and asymmetric subpage introductions. */
+.subpage { padding-top: 1px; }
+.subpage-hero { display: grid; min-height: 570px; grid-template-columns: 1fr; align-content: end; gap: 20px; padding: 160px 8vw 80px; }
+.subpage-hero .eyebrow { grid-column: 1 / -1; }
+.subpage-hero h1 { max-width: 950px; margin: 0; font-size: clamp(2.3rem, 7vw, 6.6rem); font-weight: 400; letter-spacing: .045em; line-height: 1.06; overflow-wrap: anywhere; text-wrap: balance; }
+.subpage-hero > p:last-child { max-width: 620px; margin: 0; color: var(--text-muted-on-dark); font-size: 16px; line-height: 1.7; }
+.company-hero { grid-template-columns: 1fr 1fr; align-items: end; gap: 24px 8vw; }
+.company-hero .eyebrow { grid-column: 1 / -1; }
+.company-hero h1 { grid-column: 1; font-size: clamp(2.25rem, 5.4vw, 4.5rem); }
+.company-hero-copy { grid-column: 2; justify-self: end; max-width: 430px; }
+
+/* Selected work carousel: title, visual, summary, and controls share one centered column. */
+.selected-work-section { display: flex; flex-direction: column; align-items: center; padding: 76px 20px 112px; text-align: center; }
+.selected-work-section > .eyebrow { text-align: center; }
+.selected-work-section h2 { max-width: 800px; margin: 28px 0 26px; font-size: clamp(1.5rem, 3.8vw, 3rem); font-weight: 400; letter-spacing: .08em; line-height: 1.3; text-wrap: balance; }
+.selected-work-frame { width: min(100%, 680px); aspect-ratio: 16 / 9; border: 1px solid var(--border-subtle); background-color: var(--bg-elevated); background-position: center; background-size: cover; }
+.selected-work-summary { max-width: 600px; margin: 20px 0 0; color: var(--text-muted-on-dark); font-size: 15px; line-height: 1.7; }
+.selected-work-pagination, .strength-pagination { display: flex; align-items: center; justify-content: center; gap: 22px; }
+.selected-work-pagination { margin-top: 28px; }
+.selected-work-pagination button, .strength-pagination button { display: inline-flex; min-width: 44px; min-height: 44px; align-items: center; justify-content: center; border: 1px solid var(--border-subtle); border-radius: 50%; background: transparent; color: var(--text-on-dark); font-size: 18px; cursor: pointer; }
+.selected-work-pagination button:hover, .strength-pagination button:hover { background: var(--bg-inverted); color: var(--text-on-light); }
+.selected-work-pagination span, .strength-pagination span { color: var(--text-muted-on-dark); font-size: 12px; letter-spacing: .16em; }
+
+/* Strength slider keeps all four elements in one centered vertical flow. */
+.strengths-section { padding: 94px 0 108px; border-top: 1px solid var(--border-subtle); border-bottom: 1px solid var(--border-subtle); background: var(--bg-elevated); }
+.strengths-content { width: 100%; }
+.strength-title { max-width: 100%; margin-bottom: 0; font-size: clamp(1.5rem, 4vw, 2.8rem); font-weight: 400; letter-spacing: .18em; line-height: 1.3; text-wrap: balance; }
+.strength-description { max-width: 600px; margin-bottom: 0; color: var(--text-muted-on-dark); font-size: 15px; line-height: 1.7; }
+.strength-pagination { width: 100%; }
+
+/* Dark mission and white vision blocks use only the established semantic tokens. */
+.manifesto-block { display: flex; min-height: 420px; flex-direction: column; justify-content: center; padding: 90px 10vw; }
+.manifesto-block h2 { max-width: 900px; margin: 28px 0 18px; font-size: clamp(2rem, 5vw, 4.5rem); font-weight: 400; letter-spacing: .04em; line-height: 1.15; text-wrap: balance; }
+.manifesto-block > p:last-child { max-width: 670px; margin: 0; font-size: 16px; line-height: 1.75; }
+.mission-block { background: var(--bg-canvas); color: var(--text-on-dark); }
+.mission-block > p:last-child { color: var(--text-muted-on-dark); }
+.vision-block { background: var(--bg-inverted); color: var(--text-on-light); }
+.vision-block .eyebrow { color: var(--text-on-light); }
+.vision-block > p:last-child { color: var(--text-on-light); }
+
+/* Craft and capability areas use a restrained two-zone, 60/40 desktop grid. */
+.studio-craft-section, .capability-split { display: grid; grid-template-columns: 1fr; align-items: center; gap: 36px; padding: 100px 8vw; }
+.studio-craft-copy, .capability-copy { max-width: 650px; }
+.studio-craft-copy h2, .capability-copy h2 { margin: 24px 0 18px; font-size: clamp(2rem, 4vw, 3.6rem); font-weight: 400; letter-spacing: .04em; line-height: 1.2; text-wrap: balance; }
+.studio-craft-lead { margin: 0 0 16px; font-size: 18px; line-height: 1.55; }
+.studio-craft-detail, .capability-copy > p:not(.eyebrow) { color: var(--text-muted-on-dark); font-size: 15px; line-height: 1.75; }
+.studio-craft-image { width: 100%; aspect-ratio: 1; border: 1px solid var(--border-subtle); border-radius: 0; background-color: var(--bg-elevated); background-image: linear-gradient(rgba(0,0,0,.16), rgba(0,0,0,.16)), url('/kora-studio.png'); background-position: center; background-size: cover; filter: grayscale(1); }
+
+/* Capabilities hero and service overview match the other subpages. */
+.capabilities-hero { min-height: 520px; }
+.capability-split { border-top: 1px solid var(--border-subtle); }
+.capability-reverse .capability-copy { order: 2; }
+.capability-image { width: 100%; aspect-ratio: 4 / 3; border: 1px solid var(--border-subtle); background-color: var(--bg-elevated); background-position: center; background-size: cover; filter: grayscale(1); }
+.strategy-image { background-image: linear-gradient(rgba(0,0,0,.16), rgba(0,0,0,.16)), url('/kora-studio.png'); }
+.production-image { background-image: linear-gradient(rgba(0,0,0,.2), rgba(0,0,0,.2)), url('/kora-studio.png'); background-position: 60% center; }
+.delivery-image { background-image: linear-gradient(rgba(0,0,0,.14), rgba(0,0,0,.14)), url('/kora-studio.png'); background-position: 35% center; }
+.capability-copy ul { display: flex; flex-direction: column; gap: 10px; margin: 24px 0 0; padding: 0; color: var(--text-muted-on-dark); font-size: 14px; list-style: none; }
+.capability-copy li { padding-top: 10px; border-top: 1px solid var(--border-subtle); }
+.capability-cta { display: flex; flex-direction: column; align-items: center; gap: 24px; padding: 82px 20px 110px; border-top: 1px solid var(--border-subtle); text-align: center; }
+.capability-cta .outline-button { min-height: 48px; }
+
+/* Quality manifesto and inverted standard establish the two intentional text themes. */
+.quality-manifesto { padding: 100px 10vw 110px; background: var(--bg-canvas); color: var(--text-on-dark); }
+.quality-manifesto h2 { max-width: 1000px; margin: 28px 0 22px; font-size: clamp(2rem, 5vw, 4.4rem); font-weight: 400; letter-spacing: .03em; line-height: 1.2; text-wrap: balance; }
+.quality-manifesto > p:last-child { max-width: 700px; margin: 0; color: var(--text-muted-on-dark); font-size: 16px; line-height: 1.75; }
+.production-standard { display: grid; grid-template-columns: 1fr; align-items: start; gap: 24px; padding: 78px 10vw; background: var(--bg-inverted); color: var(--text-on-light); }
+.production-standard .eyebrow { color: var(--text-on-light); }
+.production-standard h2 { margin: 22px 0 0; font-size: clamp(1.8rem, 3.5vw, 3rem); font-weight: 500; letter-spacing: .04em; line-height: 1.25; }
+.production-standard > p { max-width: 620px; margin: 0; color: var(--text-on-light); font-size: 16px; line-height: 1.75; }
+
+/* Minimalist three-pillar process uses top hairlines instead of card framing. */
+.process-section { padding: 100px 8vw 120px; }
+.process-intro { max-width: 700px; margin: 0 auto 54px; text-align: center; }
+.process-intro h2 { margin: 20px 0 0; font-size: clamp(1.8rem, 3.7vw, 3.2rem); font-weight: 400; letter-spacing: .06em; line-height: 1.25; text-wrap: balance; }
+.process-grid { display: grid; grid-template-columns: 1fr; gap: 36px; }
+.process-pillar { padding-top: 32px; border-top: 1px solid var(--border-subtle); }
+.process-number { margin: 0 0 16px; color: var(--text-muted-on-dark); font-size: 12px; letter-spacing: .2em; }
+.process-pillar h3 { margin: 0; font-size: 16px; font-weight: 600; letter-spacing: .1em; line-height: 1.5; }
+.process-pillar > p:last-child { margin: 14px 0 0; color: var(--text-muted-on-dark); font-size: 14px; line-height: 1.75; }
+
+/* Tablet and desktop refinements preserve vertical stacks below the lg breakpoint. */
+@media (min-width: 768px) {
+  .production-standard { grid-template-columns: 1fr 1fr; gap: 56px; }
+  .process-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
+}
+@media (min-width: 1024px) {
+  .studio-craft-section, .capability-split { grid-template-columns: 1.3fr 1fr; gap: 64px; }
+  .capability-reverse .capability-copy { order: 0; }
+  .capability-reverse .capability-image { order: 2; }
+  .process-grid { gap: 48px; }
+}
+@media (max-width: 767px) {
+  .subpage-hero { min-height: 510px; gap: 18px; padding: 140px 22px 64px; }
+  .subpage-hero h1 { font-size: clamp(2rem, 9vw, 3.4rem); letter-spacing: .035em; }
+  .subpage-hero > p:last-child { font-size: 15px; }
+  .company-hero { grid-template-columns: 1fr; align-content: end; }
+  .company-hero h1, .company-hero-copy { grid-column: 1; justify-self: start; }
+  .selected-work-section { padding: 66px 20px 82px; }
+  .selected-work-section h2 { margin-top: 22px; }
+  .strengths-section { padding: 76px 0 82px; }
+  .manifesto-block { min-height: 360px; padding: 72px 22px; }
+  .studio-craft-section, .capability-split { gap: 28px; padding: 76px 22px; }
+  .capability-reverse .capability-copy { order: 0; }
+  .capability-image { aspect-ratio: 4 / 3; }
+  .capability-cta { padding: 70px 20px 84px; }
+  .quality-manifesto { padding: 76px 22px 82px; }
+  .production-standard { gap: 18px; padding: 62px 22px; }
+  .process-section { padding: 76px 22px 88px; }
+  .process-intro { margin-bottom: 38px; }
+  .process-grid { gap: 32px; }
+}
+
 /* Case-study introduction keeps the long title readable on compact screens. */
 .case-page { min-height: 70vh; padding: 1px 0 0; }
 .case-intro { display: flex; flex-direction: column; align-items: center; padding: 154px 20px 44px; text-align: center; }
