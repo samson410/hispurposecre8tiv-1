@@ -17,9 +17,11 @@ export function Navbar() {
   }
 
   return (
-    <header className="site-header">
+    <header className="site-header px-4 sm:px-6 lg:px-12">
+      {/* Responsive gutters and non-shrinking controls preserve the mobile brand/menu gap. */}
       <nav aria-label="Main navigation" className="nav-inner">
-        <Link href="/" className="wordmark" aria-label="HISPURPOSECRE8TIV home">
+        {/* Compact, non-shrinking wordmark preserves clear space before the mobile menu. */}
+        <Link href="/" className="wordmark px-0 text-[13px] sm:text-[15px] lg:text-[18px] tracking-[0.08em] sm:tracking-[0.12em] whitespace-nowrap shrink-0" aria-label="HISPURPOSECRE8TIV home">
           <strong>{SITE_CONFIG.nameBold}</strong><span>{SITE_CONFIG.nameRegular}</span>
         </Link>
         <div className="desktop-nav">
@@ -28,7 +30,7 @@ export function Navbar() {
           ))}
           <span className="language-mark">EN</span>
         </div>
-        <button className="menu-toggle" aria-label={open ? 'Close navigation' : 'Open navigation'} aria-expanded={open} aria-controls="mobile-navigation" onClick={() => setOpen(!open)}>
+        <button className="menu-toggle shrink-0 min-h-[44px] min-w-[44px] flex items-center justify-center" aria-label={open ? 'Close navigation' : 'Open navigation'} aria-expanded={open} aria-controls="mobile-navigation" onClick={() => setOpen(!open)}>
           {open ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
         </button>
       </nav>

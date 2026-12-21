@@ -21,10 +21,11 @@ export function CaseStudiesGallery() {
 
   return (
     <section className="case-gallery" aria-label="Selected case studies">
-      <div className="case-filters" role="group" aria-label="Filter case studies">
+      {/* Wrapping filters keep every category fully visible on narrow mobile screens. */}
+      <div className="case-filters flex flex-wrap items-center justify-center gap-2.5 sm:gap-3 w-full max-w-full" role="group" aria-label="Filter case studies">
         {WORK_CATEGORIES.map((category) => (
           <button
-            className={`case-filter${activeCategory === category ? ' is-active' : ''}`}
+            className={`case-filter whitespace-nowrap shrink-0 px-4 py-2.5 min-h-[44px] text-[11px] sm:text-[12px] tracking-[0.12em] sm:tracking-[0.18em]${activeCategory === category ? ' is-active' : ''}`}
             type="button"
             key={category}
             aria-pressed={activeCategory === category}
