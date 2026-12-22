@@ -30,5 +30,5 @@ export default function HomePage() {
       <section className="editorial-section what-we-do" aria-labelledby="what-heading"><p className="eyebrow">CAPABILITIES</p><h2 id="what-heading">One team.<br />From strategy to delivery.</h2><p className="editorial-copy">We align creative direction, production, and digital execution to help your business communicate clearly and grow with confidence.</p><Link className="outline-button" href="/what-we-do">LEARN MORE <span aria-hidden="true">↗</span></Link></section>
       <ContactFormSection />
     </main>
-  )
+  ) 
 }

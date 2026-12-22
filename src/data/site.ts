@@ -9,10 +9,10 @@ export const SITE_CONFIG = {
   fullName: 'HISPURPOSECRE8TIV',
   siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? 'https://koraframe.com',
   tagline: 'Strategic creative direction, film, and brand systems built for business.',
-  email: 'hello@koraframe.com',
+  email: 'Hispurposecre8tiv@gmail.com',
   phone: '+234 809 555 0148',
   ...optionalLocation,
-  registration: 'RC 1948204',
+  registration: ' ',
   heroLines: ['CREATIVE', 'DIRECTION', 'BUILT BY', 'OUR TEAM'],
   navigation: [
     { label: 'Company', href: '/company' },
