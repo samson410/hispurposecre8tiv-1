@@ -15,6 +15,7 @@ export const SITE_CONFIG = {
   registration: ' ',
   heroLines: ['CREATIVE', 'DIRECTION', 'BUILT BY', 'OUR TEAM'],
   navigation: [
+    { label: 'Home', href: '/' },
     { label: 'Company', href: '/company' },
     { label: 'Quality', href: '/quality' },
     { label: 'What we do', href: '/what-we-do' },

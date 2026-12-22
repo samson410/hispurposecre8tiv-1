@@ -28,7 +28,7 @@ export function Navbar() {
           {SITE_CONFIG.navigation.map((item) => (
             <Link key={item.href} href={item.href} aria-current={pathname === item.href ? 'page' : undefined} className="nav-link">{item.label}</Link>
           ))}
-          <span className="language-mark">EN</span>
+          {/* <span className="language-mark">EN</span> */}
         </div>
         <button className="menu-toggle shrink-0 min-h-[44px] min-w-[44px] flex items-center justify-center" aria-label={open ? 'Close navigation' : 'Open navigation'} aria-expanded={open} aria-controls="mobile-navigation" onClick={() => setOpen(!open)}>
           {open ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
@@ -36,7 +36,7 @@ export function Navbar() {
       </nav>
       <div id="mobile-navigation" className={`mobile-drawer ${open ? 'is-open' : ''}`} aria-hidden={!open} inert={!open}>
         <div className="drawer-top"><span className="eyebrow">HISPURPOSECRE8TIV</span><button className="drawer-close" onClick={closeDrawer} aria-label="Close navigation"><X aria-hidden="true" /></button></div>
-        <Link href="/" onClick={closeDrawer} className="drawer-link">Home <span>↗</span></Link>
+        {/* <Link href="/" onClick={closeDrawer} className="drawer-link">Home <span>↗</span></Link> */}
         {SITE_CONFIG.navigation.map((item) => <Link key={item.href} href={item.href} onClick={closeDrawer} aria-current={pathname === item.href ? 'page' : undefined} className="drawer-link">{item.label}<span>↗</span></Link>)}
         <p className="drawer-note">Speak with our team: {SITE_CONFIG.email}</p>
       </div>
